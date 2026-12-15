@@ -41,7 +41,7 @@ The dashboard and agent API run on the same origin. Set `LEADMAXX_ENV=production
 
 For a durable HubSpot test integration, configure `HUBSPOT_TEST_TOKEN` and `HUBSPOT_TEST_PORTAL_ID`, add contact properties for score and reason, and map one local deal to a remote test deal. The provider verifies the specified portal before writes. See [.env.example](.env.example). CRM is disabled on the Vercel ephemeral database.
 
-Hosted dashboard and JSON URLs are pending deployment verification. MCP uses the local client configuration.
+Hosted dashboard and JSON URLs are pending deployment verification. MCP uses the local client configuration. The [captioned demo video](https://github.com/niharika27-hub/LeadMaxx/releases/tag/assessment-demo) shows the verified local workflows.
 
 ### Engineering notes
 
@@ -49,5 +49,8 @@ Hosted dashboard and JSON URLs are pending deployment verification. MCP uses the
 - [Auth and role matrix](docs/auth-rbac.md)
 - [Attribution, scoring, and worked example](docs/attribution-scoring.md)
 - [Demo walkthrough](docs/demo.md)
+- [Generated learning snapshot](docs/skill.md)
+
+Run the workflow tests with `python -m pip install pytest` and `python -m pytest -q`. Tests cover import preview and retry, scoped export, Excel parsing, attribution totals, prompt parity, forecasting, authorization, simulated CRM approval and skill generation.
 
 File connectors use synthetic samples. The bounded prompt layer recognizes supported reporting phrases. Outcome learning generates a candidate snapshot and a reusable skill, with activation pending temporal validation. The repository does not claim an end-to-end external integration until a test portal record and outcome are verified.

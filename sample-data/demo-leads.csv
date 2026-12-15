@@ -1,0 +1,6 @@
+source,campaign,industry,channel_type,external_id,occurred_at,name,email,company,job_role,stage,event_type
+linkedin,linkedin-cement,Cement,BTL,assessment-linkedin-01,2026-10-01T10:00:00+05:30,Anita Mehta,anita.assessment@example.com,Silverline Cement,Procurement Director,TOFU,ad_lead
+offline,offline-cement,Cement,BTL,assessment-event-01,2026-10-03T16:00:00+05:30,Anita Mehta,ANITA.ASSESSMENT@example.com,Silverline Cement,Procurement Director,MOFU,event
+website,website-cement,Cement,TTL,assessment-form-01,2026-10-07T10:00:00+05:30,Anita Mehta,anita.assessment@example.com,Silverline Cement,Procurement Director,BOFU,quote
+google,google-logistics,Logistics,TTL,assessment-google-01,2026-10-02T10:00:00+05:30,Rohit Vale,rohit.assessment@example.com,Peak Freight,Operations Head,MOFU,inquiry
+meta,meta-media,Media,ATL,assessment-meta-01,2026-10-04T10:00:00+05:30,Amir Khan,amir.assessment@example.com,Mesa Studios,Analyst,TOFU,ad_lead

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>LeadMaxx · Revenue Intelligence</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <section id="login" class="login-screen">
+    <form id="login-form" class="login-card">
+      <a class="brand" href="/"><span class="brand-mark">↗</span>LeadMaxx</a>
+      <h1>Revenue Intelligence</h1>
+      <p>Sign in to the Aster Industrial Components workspace.</p>
+      <label>Role<select name="role"><option value="cro">Chief Revenue Officer</option><option value="ops">Marketing Ops</option><option value="rep">Sales Rep</option></select></label>
+      <label>Demo password<input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="primary" type="submit">Sign in</button>
+      <p id="login-error" class="error" role="alert"></p>
+    </form>
+  </section>
+  <div id="app" class="shell hidden">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark">↗</span>LeadMaxx</a>
+      <div class="workspace"><span class="initial">A</span><div><strong>Aster Industrial</strong><small>Demo workspace</small></div></div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-footer"><span class="online"></span> Sample data · INR</div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div id="breadcrumb">Workspace</div>
+        <div class="account"><span id="role-label"></span><button class="secondary" id="logout">Sign out</button></div>
+      </header>
+      <div class="content">
+        <div id="notice" role="status" class="notice" hidden></div>
+        <section id="view" aria-live="polite"></section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

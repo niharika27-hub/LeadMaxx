@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "leadmaxx": {
+      "command": "python",
+      "args": ["REPLACE_WITH_ABSOLUTE_PATH/mcp-server/server.py"],
+      "env": {
+        "LEADMAXX_URL": "http://127.0.0.1:8000",
+        "LEADMAXX_AGENT_KEY": "REPLACE_WITH_DEMO_AGENT_CREDENTIAL"
+      }
+    }
+  }
+}
